@@ -1,0 +1,17 @@
+gpt4all
+TTS
+SpeechRecognition
+pyttsx3
+openai
+azure-cognitiveservices-speech
+azure-ai-textanalytics
+requests
+nltk
+sounddevice
+soundfile
+numpy
+playsound
+PyDictionary
+wolframalpha
+wikipedia
+pyowm
